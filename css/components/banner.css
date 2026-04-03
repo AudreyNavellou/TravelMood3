@@ -1,0 +1,30 @@
+.banner {
+	background-image: url("../../images/travel.jpg");
+	background-size: cover;
+	background-position: center;
+	padding: 150px 0;
+	text-align: center;
+	color: black;
+
+
+}
+
+.banner h1 {
+	font-size: 50px;
+	margin: 0;
+
+}
+
+
+.banner p {
+	font-size: 24px;
+	opacity: 0.9;
+	margin: 16px 0 24px 0;
+}
+
+
+
+
+
+
+
